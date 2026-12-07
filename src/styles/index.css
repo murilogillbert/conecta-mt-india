@@ -1,0 +1,265 @@
+@import 'tailwindcss';
+
+/* Tokens da identidade visual (ver plano, seção Identidade visual e UX). */
+:root {
+  --brand-green: #0b8f4d;
+  /* Verde mais escuro para texto e botões: contraste AA com branco (5,4:1). */
+  --brand-green-strong: #087a41;
+  --brand-blue: #0a3d91;
+  --brand-blue-deep: #071f4d;
+  --brand-yellow: #f5c400;
+  --brand-orange: #ff8c1a;
+  /* Laranja escuro para texto sobre branco (AA). */
+  --brand-orange-strong: #b45309;
+  --ink: #0f172a;
+  --surface: #ffffff;
+  --surface-muted: #f4f7fb;
+}
+
+@theme inline {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --color-brand-green: var(--brand-green);
+  --color-brand-green-strong: var(--brand-green-strong);
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-blue-deep: var(--brand-blue-deep);
+  --color-brand-yellow: var(--brand-yellow);
+  --color-brand-orange: var(--brand-orange);
+  --color-brand-orange-strong: var(--brand-orange-strong);
+  --color-ink: var(--ink);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+
+  --animate-blob: blob 22s ease-in-out infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-gradient: gradient-pan 12s ease infinite;
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-draw: draw 2.4s ease-out forwards;
+  --animate-fly: fly 9s ease-in-out infinite;
+  --animate-fade-up: fade-up 500ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-page-in: page-in 300ms ease-out both;
+  --animate-shimmer: shimmer 2.8s ease-in-out infinite;
+  --animate-pulse-ring: pulse-ring 2.4s ease-out infinite;
+}
+
+@layer base {
+  html {
+    color: var(--ink);
+    background: var(--surface-muted);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply font-sans antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--brand-blue);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--brand-yellow) 55%, transparent);
+  }
+}
+
+@layer components {
+  /* Texto com o gradiente da marca (Brasil → Índia). */
+  .text-gradient {
+    background: linear-gradient(90deg, var(--brand-yellow), #ffd86b 35%, var(--brand-orange));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .text-gradient-dark {
+    background: linear-gradient(90deg, var(--brand-green-strong), var(--brand-blue) 55%, var(--brand-orange-strong));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Cartão com vidro leve e brilho colorido no hover. */
+  .glass {
+    background: color-mix(in srgb, white 78%, transparent);
+    backdrop-filter: blur(10px) saturate(1.2);
+    -webkit-backdrop-filter: blur(10px) saturate(1.2);
+  }
+  .card-lift {
+    transition:
+      transform 220ms ease,
+      box-shadow 220ms ease,
+      border-color 220ms ease;
+  }
+  .card-lift:hover {
+    transform: translateY(-4px);
+    box-shadow:
+      0 18px 40px -18px rgb(10 61 145 / 0.35),
+      0 0 0 1px color-mix(in srgb, var(--brand-blue) 18%, transparent);
+  }
+
+  /* Borda em gradiente: aplicar num wrapper com padding 1px. */
+  .gradient-border {
+    background: linear-gradient(135deg, var(--brand-green), var(--brand-blue), var(--brand-orange));
+  }
+
+  .card-enter {
+    animation: var(--animate-fade-up);
+  }
+
+  /* Revela ao rolar: CSS scroll-driven (Baseline desde out/2026). Sem suporte, fica visível. */
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 22%;
+    }
+  }
+
+  /* Brilho que atravessa o botão. */
+  .shimmer {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .shimmer::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / 0.45) 50%, transparent 70%);
+    transform: translateX(-120%);
+    animation: var(--animate-shimmer);
+  }
+
+  /* Fundo de pontos sutil. */
+  .dot-grid {
+    background-image: radial-gradient(rgb(10 61 145 / 0.09) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+}
+
+/* Bolhas do fundo: gradientes radiais (sem filter: blur, que custa caro no celular),
+   animadas só com transform. */
+.bubble {
+  position: absolute;
+  border-radius: 9999px;
+  will-change: transform;
+  animation: var(--animate-blob);
+}
+
+@keyframes blob {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(6vw, -4vh) scale(1.12);
+  }
+  66% {
+    transform: translate(-5vw, 5vh) scale(0.92);
+  }
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+@keyframes gradient-pan {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes fly {
+  0% {
+    offset-distance: 0%;
+    opacity: 0;
+  }
+  8%,
+  92% {
+    opacity: 1;
+  }
+  100% {
+    offset-distance: 100%;
+    opacity: 0;
+  }
+}
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes shimmer {
+  0%,
+  55% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(120%);
+  }
+}
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+/* Acessibilidade: sem movimento para quem pediu menos animação. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal {
+    animation: none !important;
+  }
+  .route-line {
+    stroke-dashoffset: 0 !important;
+  }
+}

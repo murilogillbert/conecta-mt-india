@@ -1,0 +1,7 @@
+name = "conecta-mt-india"
+pages_build_output_dir = "dist"
+compatibility_date = "2025-10-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Variáveis públicas e segredos ficam no painel do Cloudflare
+# (Settings > Variables and Secrets) ou em .dev.vars no desenvolvimento local.

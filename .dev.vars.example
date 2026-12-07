@@ -1,0 +1,3 @@
+# Copie para .dev.vars (fora do Git). Usado pelo `wrangler pages dev`.
+SUPABASE_URL=https://<project-ref>.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=<service-role-key>
