@@ -1,5 +1,7 @@
 {
-  "switcher": { "label": "Country and language" },
+  "switcher": {
+    "label": "Country and language"
+  },
   "nav": {
     "main": "Main navigation",
     "skip": "Skip to content",
@@ -22,7 +24,11 @@
     "privacy": "Privacy policy",
     "terms": "Terms of use",
     "missionForm": "Mission form",
-    "zpeSite": "ZPE Cáceres website"
+    "zpeSite": "ZPE Cáceres website",
+    "contact": "Contact",
+    "realization": "An initiative of",
+    "hours": "Mon–Fri, 8 am–12 pm and 2–6 pm (Cuiabá time, UTC−4)",
+    "credits": "Photos: Sistema FIEMT and Unsplash (Unsplash License). Data: Mato Grosso Observatory/FIEMT, ComexStat/MDIC, MAPA and CNI."
   },
   "common": {
     "loading": "Loading…",
@@ -42,12 +48,34 @@
     "emptyList": "Nothing here yet.",
     "confirmDelete": "Are you sure you want to delete this?"
   },
-  "country": { "BR": "Brazil", "IN": "India" },
-  "status": { "pendente": "Under review", "verificada": "Verified", "rejeitada": "Rejected" },
-  "source": { "cadastro": "Self-registered", "mapeada": "Mapped by management" },
-  "role": { "admin": "Admin", "gestao": "Management", "empresa": "Company" },
-  "size": { "micro": "Micro", "pequena": "Small", "media": "Medium", "grande": "Large" },
-  "productKind": { "oferta": "Offer", "demanda": "Demand" },
+  "country": {
+    "BR": "Brazil",
+    "IN": "India"
+  },
+  "status": {
+    "pendente": "Under review",
+    "verificada": "Verified",
+    "rejeitada": "Rejected"
+  },
+  "source": {
+    "cadastro": "Self-registered",
+    "mapeada": "Mapped by management"
+  },
+  "role": {
+    "admin": "Admin",
+    "gestao": "Management",
+    "empresa": "Company"
+  },
+  "size": {
+    "micro": "Micro",
+    "pequena": "Small",
+    "media": "Medium",
+    "grande": "Large"
+  },
+  "productKind": {
+    "oferta": "Offer",
+    "demanda": "Demand"
+  },
   "interest": {
     "investimento": "Investment",
     "joint_venture": "Joint venture",
@@ -57,7 +85,11 @@
     "tecnologia": "Technology",
     "distribuicao": "Distribution"
   },
-  "connection": { "enviado": "Request sent", "aceito": "Connection accepted", "recusado": "Declined" },
+  "connection": {
+    "enviado": "Request sent",
+    "aceito": "Connection accepted",
+    "recusado": "Declined"
+  },
   "fields": {
     "name": "Legal name",
     "tradeName": "Trade name",
@@ -146,11 +178,14 @@
   },
   "home": {
     "hero": {
-      "badge": "On the road to the Mato Grosso–India mission",
-      "title": "Connecting Mato Grosso and India",
-      "subtitle": "Find buyers, suppliers and investors among Brazilian and Indian companies, and discover the Cáceres Export Processing Zone.",
+      "badge": "Mato Grosso–India business mission",
+      "title": "Where Mato Grosso’s\nproduction meets\nIndia’s scale",
+      "subtitle": "A platform by Mato Grosso’s institutions to connect buyers, suppliers and investors from both countries, with verified companies and the Cáceres Export Processing Zone as a gateway.",
       "ctaSignup": "Register my company",
-      "ctaMission": "Join the mission"
+      "ctaMission": "Join the mission",
+      "statExports": "exported by Mato Grosso in 2025",
+      "statIndia": "from Mato Grosso to India in 2025",
+      "statGrowth": "growth of Mato Grosso’s sales to India since 2021"
     },
     "numbers": {
       "title": "Platform numbers",
@@ -183,10 +218,11 @@
       "count_other": "{{count}} interested companies"
     },
     "zpe": {
-      "title": "Why set up in the Cáceres ZPE",
-      "subtitle": "Tax and logistics benefits for export-oriented manufacturers.",
+      "title": "Manufacture in Brazil under an export regime",
+      "subtitle": "Plants in the ZPE benefit from suspended federal taxes on machinery and inputs and on-site customs clearance, next to grain, cotton and mineral production.",
       "site": "ZPE website",
-      "more": "How to set up"
+      "more": "How to set up",
+      "eyebrow": "The Cáceres ZPE case"
     },
     "validators": {
       "eyebrow": "Credibility",
@@ -197,7 +233,59 @@
       "title": "Join the Mato Grosso–India mission",
       "subtitle": "Sign up for the mission and register your company to arrive with conversations already under way.",
       "mission": "Mission form",
-      "zpe": "Discover ZPE Cáceres"
+      "zpe": "Discover ZPE Cáceres",
+      "eyebrow": "Next step"
+    },
+    "source": "Source",
+    "sourceShort": "source",
+    "units": {
+      "bi": "bn",
+      "mi": "m"
+    },
+    "why": {
+      "eyebrow": "Why Mato Grosso",
+      "title": "Production scale, a diverse export basket and access to the world",
+      "subtitle": "The state leads Brazil’s agricultural output and increasingly turns it into industry: oil, ethanol, fibres, food and minerals.",
+      "item1Title": "No. 1 in Brazil",
+      "item1Body": "Brazil’s largest producer of soybeans, corn and cotton.",
+      "item2Body": "in exports in 2025, among the top five exporting states.",
+      "item3Body": "countries bought products from Mato Grosso in 2025.",
+      "photoAlt": "Grain processing plant with silos",
+      "photoCredit": "Photo: Sistema FIEMT"
+    },
+    "india": {
+      "eyebrow": "Mato Grosso → India",
+      "title": "A trade relationship that is already growing fast",
+      "subtitle": "Mato Grosso’s sales to India rose from US$ 123 million in 2021 to US$ 774 million in 2025. By October 2026 the state had already reached 98% of the 2025 value.",
+      "chartTitle": "Mato Grosso exports to India · US$ million (FOB)",
+      "chartAria": "Bar chart: 2021 US$ 123m, 2022 US$ 280m, 2023 US$ 1,075m, 2024 US$ 392m, 2025 US$ 774m, 2026 (Jan–Oct) US$ 730m",
+      "chartNote": "* 2026: January to October.",
+      "basketTitle": "What Mato Grosso sells to India",
+      "basket": {
+        "algodao": "Cotton",
+        "ouro": "Gold",
+        "feijoes": "Beans and pulses",
+        "oleoSoja": "Soybean oil",
+        "gergelim": "Sesame",
+        "madeira": "Timber"
+      },
+      "brToIn": "exported by Brazil to India in 2025, with about US$ 8.5 bn the other way.",
+      "outsideAgreement": "of Brazil’s exports to India fall outside the Mercosur–India trade agreement: room to grow.",
+      "photoAlt": "Mumbai waterfront with the Gateway of India and the Taj Mahal Palace",
+      "photoQuote": "Mumbai, India’s financial centre and the gateway to a market of 1.4 billion people.",
+      "photoCredit": "Photo: Unsplash"
+    },
+    "how": {
+      "eyebrow": "How it works",
+      "title": "From registration to the business meeting",
+      "step1Title": "Register",
+      "step1Body": "The company creates an account and fills in its profile, products, demands and interests in English and Portuguese.",
+      "step2Title": "Verification",
+      "step2Body": "FIEMT, the ZPE and the Chamber of Commerce check the data. Only verified companies are listed.",
+      "step3Title": "Connections",
+      "step3Body": "The platform suggests partners by sector and HS code. Contacts are shared once a connection is accepted.",
+      "step4Title": "Mission",
+      "step4Body": "Accepted connections shape the meeting agenda of the Mato Grosso–India mission."
     }
   },
   "directory": {
@@ -245,7 +333,9 @@
     "needVerified": "Your company must be verified to request connections.",
     "yours": "This is your company"
   },
-  "contacts": { "primary": "Primary" },
+  "contacts": {
+    "primary": "Primary"
+  },
   "zpe": {
     "title": "Cáceres ZPE",
     "subtitle": "Export Processing Zone in western Mato Grosso: a gateway for Indian manufacturers into Brazil.",
@@ -299,7 +389,8 @@
     "resetTitle": "Create a new password",
     "resetInvalid": "Invalid or expired link. Request a new recovery link.",
     "savePassword": "Save password",
-    "passwordUpdated": "Password updated."
+    "passwordUpdated": "Password updated.",
+    "sideQuote": "Companies from Mato Grosso and India, verified by the institutions, ready to do business."
   },
   "panel": {
     "needsCompany": "You have not registered your company yet.",
@@ -394,7 +485,12 @@
   },
   "gestao": {
     "title": "Management panel",
-    "nav": { "home": "Queue and indicators", "companies": "Companies", "opportunities": "Opportunities", "connections": "Connections" },
+    "nav": {
+      "home": "Queue and indicators",
+      "companies": "Companies",
+      "opportunities": "Opportunities",
+      "connections": "Connections"
+    },
     "exportCsv": "Export CSV",
     "mapped": "Mapped",
     "connectionsAccepted": "Accepted connections",
@@ -432,7 +528,14 @@
     "date": "Date"
   },
   "admin": {
-    "nav": { "users": "Users", "institutions": "Institutions", "sectors": "Sectors", "zpe": "ZPE benefits", "texts": "Site texts", "audit": "Audit" },
+    "nav": {
+      "users": "Users",
+      "institutions": "Institutions",
+      "sectors": "Sectors",
+      "zpe": "ZPE benefits",
+      "texts": "Site texts",
+      "audit": "Audit"
+    },
     "users": "Users and roles",
     "invite": "Invite user",
     "inviteHelp": "The person receives an email to create a password.",
@@ -458,23 +561,56 @@
     "privacy": {
       "title": "Privacy policy",
       "sections": [
-        { "title": "Data controller", "body": "The data controller institution and the data protection officer (DPO) contact will be listed here." },
-        { "title": "Data we collect", "body": "Company data (legal name, registration, sector, products, interests) and contact people data (name, position, email, phone, WhatsApp and languages), plus the name and email of the account holder." },
-        { "title": "How we use it", "body": "To publish the company profile, suggest partners and allow contact between verified companies and the partner institutions while preparing the Mato Grosso–India mission." },
-        { "title": "Who we share it with", "body": "Verified company data is public. Contact people are never public: they are shown only to the management institutions (FIEMT, ZPE Cáceres, Mato Grosso Chamber of Commerce and CCIB, if it joins) and to verified companies with an accepted connection." },
-        { "title": "Your rights", "body": "You can correct your data at any time in the panel and delete the account and all data yourself, under Profile > Delete account." },
-        { "title": "Security", "body": "Data is stored in a database with role-based access control. Sensitive actions, such as company verification and role changes, are logged." }
+        {
+          "title": "Data controller",
+          "body": "The data controller institution and the data protection officer (DPO) contact will be listed here."
+        },
+        {
+          "title": "Data we collect",
+          "body": "Company data (legal name, registration, sector, products, interests) and contact people data (name, position, email, phone, WhatsApp and languages), plus the name and email of the account holder."
+        },
+        {
+          "title": "How we use it",
+          "body": "To publish the company profile, suggest partners and allow contact between verified companies and the partner institutions while preparing the Mato Grosso–India mission."
+        },
+        {
+          "title": "Who we share it with",
+          "body": "Verified company data is public. Contact people are never public: they are shown only to the management institutions (FIEMT, ZPE Cáceres, Mato Grosso Chamber of Commerce and CCIB, if it joins) and to verified companies with an accepted connection."
+        },
+        {
+          "title": "Your rights",
+          "body": "You can correct your data at any time in the panel and delete the account and all data yourself, under Profile > Delete account."
+        },
+        {
+          "title": "Security",
+          "body": "Data is stored in a database with role-based access control. Sensitive actions, such as company verification and role changes, are logged."
+        }
       ]
     },
     "terms": {
       "title": "Terms of use",
       "sections": [
-        { "title": "Using the platform", "body": "Conecta MT–India is free and aims to bring Brazilian and Indian companies together. Negotiations happen directly between the companies." },
-        { "title": "Registration", "body": "Each company is responsible for the accuracy of its information. The management team may verify, reject or remove records with incorrect data." },
-        { "title": "Content", "body": "Illegal or misleading content, or content that violates third-party rights, is not allowed." },
-        { "title": "Liability", "body": "The partner institutions are not liable for deals closed between the companies." }
+        {
+          "title": "Using the platform",
+          "body": "Conecta MT–India is free and aims to bring Brazilian and Indian companies together. Negotiations happen directly between the companies."
+        },
+        {
+          "title": "Registration",
+          "body": "Each company is responsible for the accuracy of its information. The management team may verify, reject or remove records with incorrect data."
+        },
+        {
+          "title": "Content",
+          "body": "Illegal or misleading content, or content that violates third-party rights, is not allowed."
+        },
+        {
+          "title": "Liability",
+          "body": "The partner institutions are not liable for deals closed between the companies."
+        }
       ]
     }
   },
-  "notFound": { "title": "Page not found.", "home": "Back to home" }
+  "notFound": {
+    "title": "Page not found.",
+    "home": "Back to home"
+  }
 }

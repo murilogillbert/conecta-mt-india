@@ -66,7 +66,7 @@ export function CompaniesPage() {
       <PageHeader title={t('directory.title')} subtitle={t('directory.subtitle')} />
       <form
         role="search"
-        className="glass animate-fade-up mb-6 grid gap-3 rounded-2xl border border-white/80 p-4 shadow-lg shadow-blue-950/5 sm:grid-cols-2 lg:grid-cols-6"
+        className="animate-fade-up mb-8 grid gap-3 rounded-lg border border-line bg-white p-5 sm:grid-cols-2 lg:grid-cols-6"
         onSubmit={(e) => e.preventDefault()}
       >
         <div className="flex flex-col gap-1.5 lg:col-span-2">

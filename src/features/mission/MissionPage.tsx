@@ -24,7 +24,7 @@ export function MissionPage() {
             <a href={env.missionFormUrl} target="_blank" rel="noreferrer" className={buttonVariants({ variant: 'orange', size: 'lg' })}>
               {t('mission.form')} <ExternalLink aria-hidden />
             </a>
-            <Link to="/cadastro" className={buttonVariants({ variant: 'outline', size: 'lg' })}>{t('mission.signup')}</Link>
+            <Link viewTransition to="/cadastro" className={buttonVariants({ variant: 'outline', size: 'lg' })}>{t('mission.signup')}</Link>
           </div>
           <p className="text-xs text-slate-500">{t('mission.formNote')}</p>
         </CardContent>

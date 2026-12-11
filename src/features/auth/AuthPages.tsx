@@ -23,20 +23,26 @@ function safeNext(value: string | null) {
 }
 
 function AuthCard({ title, subtitle, children }: { title: string; subtitle?: string; children: React.ReactNode }) {
+  const { t } = useTranslation();
   return (
-    <div className="relative mx-auto w-full max-w-md px-4 py-14">
-      {/* auréola colorida atrás do cartão */}
-      <div aria-hidden className="absolute inset-x-0 top-6 -z-10 mx-auto h-72 max-w-sm rounded-full bg-[conic-gradient(from_90deg,var(--brand-green),var(--brand-blue),var(--brand-orange),var(--brand-yellow),var(--brand-green))] opacity-30 [filter:blur(60px)] animate-blob" />
-      <div className="gradient-border animate-fade-up rounded-3xl p-px shadow-2xl shadow-blue-950/15">
-        <Card className="rounded-[calc(1.5rem-1px)] border-0 bg-white">
-          <CardHeader className="pb-4">
-            <span aria-hidden className="mb-2 flex gap-1.5">
-              <Flag country="BR" /> <Flag country="IN" />
-            </span>
-            <CardTitle className="text-2xl font-extrabold">{title}</CardTitle>
-            {subtitle && <p className="text-sm text-slate-600">{subtitle}</p>}
+    <div className="grid min-h-[calc(100vh-7rem)] lg:grid-cols-2">
+      {/* Painel com foto: só em telas largas */}
+      <aside className="photo-navy grain hidden bg-navy p-12 text-ivory lg:flex lg:flex-col lg:justify-end">
+        <img src="/images/hero-industria.webp" alt="" className="inset-0 h-full w-full object-cover" />
+        <span aria-hidden className="mb-6 flex gap-2">
+          <Flag country="BR" /> <Flag country="IN" />
+        </span>
+        <p className="max-w-md font-display text-3xl font-light leading-snug">{t('auth.sideQuote')}</p>
+        <p className="mt-4 text-xs text-ivory/50">{t('footer.credits')}</p>
+      </aside>
+      <div className="flex items-center justify-center px-4 py-14">
+        <Card className="w-full max-w-md animate-fade-up border-0 bg-transparent">
+          <CardHeader className="px-0 pb-6">
+            <span aria-hidden className="mb-4 block h-px w-12 bg-gold" />
+            <CardTitle className="text-3xl font-normal">{title}</CardTitle>
+            {subtitle && <p className="mt-2 text-sm text-slate-600">{subtitle}</p>}
           </CardHeader>
-          <CardContent>{children}</CardContent>
+          <CardContent className="px-0">{children}</CardContent>
         </Card>
       </div>
     </div>

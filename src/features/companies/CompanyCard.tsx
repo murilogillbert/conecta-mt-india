@@ -31,36 +31,20 @@ export function CompanyLogo({ url, name, size = 48 }: { url: string | null; name
       width={size}
       height={size}
       loading="lazy"
-      className="shrink-0 rounded-xl bg-white object-contain ring-1 ring-slate-200"
+      className="shrink-0 rounded-md bg-white object-contain ring-1 ring-line"
       style={{ width: size, height: size }}
     />
   ) : (
+    // Monograma provisório enquanto a empresa não envia o logo
     <div
       aria-hidden
       title={name}
-      className={cn('flex shrink-0 items-center justify-center rounded-xl bg-linear-to-br font-bold text-white shadow-md', gradientFor(name))}
-      style={{ width: size, height: size, fontSize: size * 0.36 }}
+      className="flex shrink-0 items-center justify-center rounded-md bg-navy font-display text-gold ring-1 ring-gold/30"
+      style={{ width: size, height: size, fontSize: size * 0.38 }}
     >
-      {initials(name) || <Building2 className="size-1/2" />}
+      {initials(name) || <Building2 className="size-1/2" strokeWidth={1.5} />}
     </div>
   );
-}
-
-const GRADIENTS = [
-  'from-emerald-400 to-brand-green-strong',
-  'from-sky-400 to-brand-blue',
-  'from-amber-300 to-orange-500',
-  'from-orange-400 to-rose-500',
-  'from-teal-400 to-cyan-700',
-  'from-indigo-400 to-brand-blue',
-  'from-lime-400 to-emerald-600',
-];
-
-/** Cor estável por nome, para o logo provisório. */
-function gradientFor(name: string) {
-  let h = 0;
-  for (const ch of name) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  return GRADIENTS[h % GRADIENTS.length];
 }
 
 function initials(name: string) {
@@ -81,29 +65,16 @@ export function CompanyCard({ company, extra }: { company: CardCompany; extra?: 
 
   return (
     <Link
+      viewTransition
       to={`/empresas/${company.id}`}
-      className="reveal card-lift group relative flex h-full flex-col gap-3 overflow-hidden rounded-2xl border border-slate-200/80 bg-white/90 p-4 pt-5 shadow-sm"
+      className="reveal card-quiet group relative flex h-full flex-col gap-3 rounded-lg border border-line bg-white p-5"
     >
-      {/* Faixa com as cores do país */}
-      <span
-        aria-hidden
-        className={cn(
-          'absolute inset-x-0 top-0 h-1 bg-linear-to-r',
-          company.country === 'BR' ? 'from-brand-green via-brand-yellow to-brand-blue' : 'from-brand-orange via-white to-brand-green',
-        )}
-      />
-      {/* Brilho que aparece no hover */}
-      <span
-        aria-hidden
-        className={cn(
-          'pointer-events-none absolute -right-10 -top-10 size-32 rounded-full opacity-0 transition-opacity duration-300 group-hover:opacity-100',
-          company.country === 'BR' ? 'bg-[radial-gradient(circle,rgb(245_196_0/0.25),transparent_70%)]' : 'bg-[radial-gradient(circle,rgb(255_140_26/0.25),transparent_70%)]',
-        )}
-      />
+      {/* Fio fino com a cor do país: dourado para Brasil, açafrão para Índia */}
+      <span aria-hidden className={cn('absolute left-5 top-0 h-0.5 w-10', company.country === 'BR' ? 'bg-gold' : 'bg-saffron')} />
       <div className="flex items-start gap-3">
         <CompanyLogo url={company.logo_url} name={company.name} />
         <div className="min-w-0 flex-1">
-          <p className="truncate font-semibold text-ink group-hover:text-brand-blue">
+          <p className="truncate font-display text-lg text-navy group-hover:text-gold-ink">
             {company.trade_name || company.name}
           </p>
           <p className="mt-0.5 flex items-center gap-1.5 text-xs text-slate-600">

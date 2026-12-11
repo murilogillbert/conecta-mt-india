@@ -134,7 +134,7 @@ function ManagerShell<R extends { id: string }>({
   );
 }
 
-const rowClass = 'flex items-start justify-between gap-3 rounded-xl border border-slate-200/80 bg-white/90 p-4 transition-shadow hover:shadow-md';
+const rowClass = 'flex items-start justify-between gap-3 card-quiet rounded-lg border border-line bg-white p-4';
 
 // ---------------------------------------------------------------- produtos
 

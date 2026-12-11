@@ -1,5 +1,7 @@
 {
-  "switcher": { "label": "País e idioma" },
+  "switcher": {
+    "label": "País e idioma"
+  },
   "nav": {
     "main": "Navegação principal",
     "skip": "Pular para o conteúdo",
@@ -22,7 +24,11 @@
     "privacy": "Política de privacidade",
     "terms": "Termos de uso",
     "missionForm": "Formulário da missão",
-    "zpeSite": "Site da ZPE Cáceres"
+    "zpeSite": "Site da ZPE Cáceres",
+    "contact": "Contato",
+    "realization": "Realização",
+    "hours": "Seg. a sex., 8h às 12h e 14h às 18h",
+    "credits": "Fotos: Sistema FIEMT e Unsplash (licença Unsplash). Dados: Observatório de Mato Grosso/FIEMT, ComexStat/MDIC, MAPA e CNI."
   },
   "common": {
     "loading": "Carregando…",
@@ -42,12 +48,34 @@
     "emptyList": "Nada cadastrado ainda.",
     "confirmDelete": "Tem certeza que deseja excluir?"
   },
-  "country": { "BR": "Brasil", "IN": "Índia" },
-  "status": { "pendente": "Em verificação", "verificada": "Verificada", "rejeitada": "Rejeitada" },
-  "source": { "cadastro": "Cadastro próprio", "mapeada": "Mapeada pela gestão" },
-  "role": { "admin": "Admin", "gestao": "Gestão", "empresa": "Empresa" },
-  "size": { "micro": "Microempresa", "pequena": "Pequena", "media": "Média", "grande": "Grande" },
-  "productKind": { "oferta": "Oferta", "demanda": "Demanda" },
+  "country": {
+    "BR": "Brasil",
+    "IN": "Índia"
+  },
+  "status": {
+    "pendente": "Em verificação",
+    "verificada": "Verificada",
+    "rejeitada": "Rejeitada"
+  },
+  "source": {
+    "cadastro": "Cadastro próprio",
+    "mapeada": "Mapeada pela gestão"
+  },
+  "role": {
+    "admin": "Admin",
+    "gestao": "Gestão",
+    "empresa": "Empresa"
+  },
+  "size": {
+    "micro": "Microempresa",
+    "pequena": "Pequena",
+    "media": "Média",
+    "grande": "Grande"
+  },
+  "productKind": {
+    "oferta": "Oferta",
+    "demanda": "Demanda"
+  },
   "interest": {
     "investimento": "Investimento",
     "joint_venture": "Joint venture",
@@ -57,7 +85,11 @@
     "tecnologia": "Tecnologia",
     "distribuicao": "Distribuição"
   },
-  "connection": { "enviado": "Pedido enviado", "aceito": "Conexão aceita", "recusado": "Recusado" },
+  "connection": {
+    "enviado": "Pedido enviado",
+    "aceito": "Conexão aceita",
+    "recusado": "Recusado"
+  },
   "fields": {
     "name": "Razão social",
     "tradeName": "Nome fantasia",
@@ -146,11 +178,14 @@
   },
   "home": {
     "hero": {
-      "badge": "Rumo à missão Mato Grosso–Índia",
-      "title": "Conectando Mato Grosso e Índia",
-      "subtitle": "Encontre compradores, fornecedores e investidores entre empresas brasileiras e indianas, e conheça a ZPE de Cáceres.",
+      "badge": "Missão empresarial Mato Grosso–Índia",
+      "title": "Onde a produção de\nMato Grosso encontra\na escala da Índia",
+      "subtitle": "Plataforma das instituições de Mato Grosso para aproximar compradores, fornecedores e investidores dos dois países, com empresas verificadas e a ZPE de Cáceres como porta de entrada.",
       "ctaSignup": "Cadastrar minha empresa",
-      "ctaMission": "Inscrever-se na missão"
+      "ctaMission": "Inscrever-se na missão",
+      "statExports": "exportados por Mato Grosso em 2025",
+      "statIndia": "de MT para a Índia em 2025",
+      "statGrowth": "crescimento das vendas de MT à Índia desde 2021"
     },
     "numbers": {
       "title": "Números da plataforma",
@@ -184,10 +219,11 @@
       "count_other": "{{count}} empresas interessadas"
     },
     "zpe": {
-      "title": "Por que instalar na ZPE de Cáceres",
-      "subtitle": "Benefícios fiscais e logísticos para indústrias voltadas à exportação.",
+      "title": "Produzir no Brasil com regime de exportação",
+      "subtitle": "Indústrias instaladas na ZPE contam com suspensão de tributos federais sobre máquinas e insumos e despacho aduaneiro no próprio local, ao lado da produção de grãos, algodão e minérios.",
       "site": "Site da ZPE",
-      "more": "Saiba como se instalar"
+      "more": "Saiba como se instalar",
+      "eyebrow": "A tese da ZPE de Cáceres"
     },
     "validators": {
       "eyebrow": "Credibilidade",
@@ -198,7 +234,59 @@
       "title": "Participe da missão Mato Grosso–Índia",
       "subtitle": "Inscreva-se para a missão e cadastre sua empresa para chegar com as conversas já iniciadas.",
       "mission": "Formulário da missão",
-      "zpe": "Conhecer a ZPE Cáceres"
+      "zpe": "Conhecer a ZPE Cáceres",
+      "eyebrow": "Próximo passo"
+    },
+    "source": "Fonte",
+    "sourceShort": "fonte",
+    "units": {
+      "bi": "bi",
+      "mi": "mi"
+    },
+    "why": {
+      "eyebrow": "Por que Mato Grosso",
+      "title": "Escala de produção, pauta diversificada e acesso ao mundo",
+      "subtitle": "O estado lidera a produção agrícola do país e transforma cada vez mais essa matéria-prima em indústria: óleo, etanol, fibras, alimentos e minerais.",
+      "item1Title": "Nº 1 do Brasil",
+      "item1Body": "Maior produtor nacional de soja, milho e algodão.",
+      "item2Body": "em exportações em 2025, entre os cinco estados que mais exportaram.",
+      "item3Body": "países compraram produtos de Mato Grosso em 2025.",
+      "photoAlt": "Unidade industrial de processamento de grãos com silos",
+      "photoCredit": "Foto: Sistema FIEMT"
+    },
+    "india": {
+      "eyebrow": "Mato Grosso → Índia",
+      "title": "Uma relação comercial que já cresce rápido",
+      "subtitle": "As vendas de Mato Grosso para a Índia passaram de US$ 123 milhões em 2021 para US$ 774 milhões em 2025. Até outubro de 2026, o estado já tinha alcançado 98% do valor de 2025.",
+      "chartTitle": "Exportações de MT para a Índia · US$ milhões (FOB)",
+      "chartAria": "Gráfico de barras: 2021 US$ 123 mi, 2022 US$ 280 mi, 2023 US$ 1.075 mi, 2024 US$ 392 mi, 2025 US$ 774 mi, 2026 (jan–out) US$ 730 mi",
+      "chartNote": "* 2026: acumulado de janeiro a outubro.",
+      "basketTitle": "O que Mato Grosso vende à Índia",
+      "basket": {
+        "algodao": "Algodão",
+        "ouro": "Ouro",
+        "feijoes": "Feijões",
+        "oleoSoja": "Óleo de soja",
+        "gergelim": "Gergelim",
+        "madeira": "Madeira"
+      },
+      "brToIn": "exportados pelo Brasil à Índia em 2025, com cerca de US$ 8,5 bi no sentido inverso.",
+      "outsideAgreement": "das exportações brasileiras à Índia ocorrem fora do acordo comercial Mercosul–Índia: espaço para ampliar.",
+      "photoAlt": "Orla de Mumbai com o Gateway of India e o Taj Mahal Palace",
+      "photoQuote": "Mumbai, centro financeiro da Índia e porta de entrada para o mercado de 1,4 bilhão de pessoas.",
+      "photoCredit": "Foto: Unsplash"
+    },
+    "how": {
+      "eyebrow": "Como funciona",
+      "title": "Do cadastro à reunião de negócios",
+      "step1Title": "Cadastro",
+      "step1Body": "A empresa cria a conta e preenche perfil, produtos, demandas e interesses em português e inglês.",
+      "step2Title": "Verificação",
+      "step2Body": "FIEMT, ZPE e Câmara de Comércio conferem os dados. Só empresas verificadas aparecem no diretório.",
+      "step3Title": "Conexões",
+      "step3Body": "A plataforma sugere parceiros pelo setor e código HS. Os contatos são liberados quando a conexão é aceita.",
+      "step4Title": "Missão",
+      "step4Body": "As conexões aceitas orientam a agenda de reuniões da missão Mato Grosso–Índia."
     }
   },
   "directory": {
@@ -247,7 +335,9 @@
     "needVerified": "Sua empresa precisa estar verificada para pedir conexões.",
     "yours": "Esta é a sua empresa"
   },
-  "contacts": { "primary": "Principal" },
+  "contacts": {
+    "primary": "Principal"
+  },
   "zpe": {
     "title": "ZPE de Cáceres",
     "subtitle": "Zona de Processamento de Exportação no oeste de Mato Grosso: porta de entrada para indústrias indianas no Brasil.",
@@ -301,7 +391,8 @@
     "resetTitle": "Criar nova senha",
     "resetInvalid": "Link inválido ou expirado. Peça um novo link de recuperação.",
     "savePassword": "Salvar senha",
-    "passwordUpdated": "Senha atualizada."
+    "passwordUpdated": "Senha atualizada.",
+    "sideQuote": "Empresas de Mato Grosso e da Índia, verificadas pelas instituições, prontas para fazer negócio."
   },
   "panel": {
     "needsCompany": "Você ainda não cadastrou sua empresa.",
@@ -396,7 +487,12 @@
   },
   "gestao": {
     "title": "Painel da gestão",
-    "nav": { "home": "Fila e indicadores", "companies": "Empresas", "opportunities": "Oportunidades", "connections": "Conexões" },
+    "nav": {
+      "home": "Fila e indicadores",
+      "companies": "Empresas",
+      "opportunities": "Oportunidades",
+      "connections": "Conexões"
+    },
     "exportCsv": "Exportar CSV",
     "mapped": "Mapeadas",
     "connectionsAccepted": "Conexões aceitas",
@@ -434,7 +530,14 @@
     "date": "Data"
   },
   "admin": {
-    "nav": { "users": "Usuários", "institutions": "Instituições", "sectors": "Setores", "zpe": "Benefícios da ZPE", "texts": "Textos do site", "audit": "Auditoria" },
+    "nav": {
+      "users": "Usuários",
+      "institutions": "Instituições",
+      "sectors": "Setores",
+      "zpe": "Benefícios da ZPE",
+      "texts": "Textos do site",
+      "audit": "Auditoria"
+    },
     "users": "Usuários e papéis",
     "invite": "Convidar usuário",
     "inviteHelp": "A pessoa recebe um e-mail para criar a senha.",
@@ -460,23 +563,56 @@
     "privacy": {
       "title": "Política de privacidade",
       "sections": [
-        { "title": "Quem é o controlador", "body": "A instituição controladora dos dados e o canal do encarregado (DPO) serão informados aqui." },
-        { "title": "Quais dados coletamos", "body": "Dados da empresa (razão social, documento, setor, produtos, interesses) e dados das pessoas de contato (nome, cargo, e-mail, telefone, WhatsApp e idiomas), além do e-mail e nome de quem cria a conta." },
-        { "title": "Para que usamos", "body": "Para publicar o perfil da empresa, sugerir parceiros e permitir o contato entre empresas verificadas e as instituições parceiras na preparação da missão Mato Grosso–Índia." },
-        { "title": "Com quem compartilhamos", "body": "Os dados das empresas verificadas são públicos. Os contatos de pessoas nunca são públicos: aparecem só para as instituições da gestão (FIEMT, ZPE Cáceres, Câmara de Comércio de MT e CCIB, se aderir) e para empresas verificadas com conexão aceita." },
-        { "title": "Seus direitos", "body": "Você pode corrigir os dados a qualquer momento no painel e excluir a conta e todos os dados pelo próprio painel, em Perfil > Excluir conta." },
-        { "title": "Segurança", "body": "Os dados ficam em banco com controle de acesso por papel. Ações sensíveis, como verificação de empresas e alteração de papéis, são registradas." }
+        {
+          "title": "Quem é o controlador",
+          "body": "A instituição controladora dos dados e o canal do encarregado (DPO) serão informados aqui."
+        },
+        {
+          "title": "Quais dados coletamos",
+          "body": "Dados da empresa (razão social, documento, setor, produtos, interesses) e dados das pessoas de contato (nome, cargo, e-mail, telefone, WhatsApp e idiomas), além do e-mail e nome de quem cria a conta."
+        },
+        {
+          "title": "Para que usamos",
+          "body": "Para publicar o perfil da empresa, sugerir parceiros e permitir o contato entre empresas verificadas e as instituições parceiras na preparação da missão Mato Grosso–Índia."
+        },
+        {
+          "title": "Com quem compartilhamos",
+          "body": "Os dados das empresas verificadas são públicos. Os contatos de pessoas nunca são públicos: aparecem só para as instituições da gestão (FIEMT, ZPE Cáceres, Câmara de Comércio de MT e CCIB, se aderir) e para empresas verificadas com conexão aceita."
+        },
+        {
+          "title": "Seus direitos",
+          "body": "Você pode corrigir os dados a qualquer momento no painel e excluir a conta e todos os dados pelo próprio painel, em Perfil > Excluir conta."
+        },
+        {
+          "title": "Segurança",
+          "body": "Os dados ficam em banco com controle de acesso por papel. Ações sensíveis, como verificação de empresas e alteração de papéis, são registradas."
+        }
       ]
     },
     "terms": {
       "title": "Termos de uso",
       "sections": [
-        { "title": "Uso da plataforma", "body": "O Conecta MT–Índia é gratuito e serve para aproximar empresas brasileiras e indianas. As negociações acontecem diretamente entre as empresas." },
-        { "title": "Cadastro", "body": "A empresa se responsabiliza pela veracidade das informações. A gestão pode verificar, rejeitar ou remover cadastros com dados incorretos." },
-        { "title": "Conteúdo", "body": "Não é permitido publicar conteúdo ilegal, enganoso ou que viole direitos de terceiros." },
-        { "title": "Responsabilidade", "body": "As instituições parceiras não respondem pelos negócios fechados entre as empresas." }
+        {
+          "title": "Uso da plataforma",
+          "body": "O Conecta MT–Índia é gratuito e serve para aproximar empresas brasileiras e indianas. As negociações acontecem diretamente entre as empresas."
+        },
+        {
+          "title": "Cadastro",
+          "body": "A empresa se responsabiliza pela veracidade das informações. A gestão pode verificar, rejeitar ou remover cadastros com dados incorretos."
+        },
+        {
+          "title": "Conteúdo",
+          "body": "Não é permitido publicar conteúdo ilegal, enganoso ou que viole direitos de terceiros."
+        },
+        {
+          "title": "Responsabilidade",
+          "body": "As instituições parceiras não respondem pelos negócios fechados entre as empresas."
+        }
       ]
     }
   },
-  "notFound": { "title": "Página não encontrada.", "home": "Voltar para o início" }
+  "notFound": {
+    "title": "Página não encontrada.",
+    "home": "Voltar para o início"
+  }
 }

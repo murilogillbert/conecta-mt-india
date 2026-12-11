@@ -24,7 +24,7 @@ export function CountrySwitcher() {
   }
 
   return (
-    <div className="bg-ink text-white">
+    <div className="border-b border-white/5 bg-[#071326] text-ivory">
       <div
         role="group"
         aria-label={t('switcher.label')}
@@ -41,11 +41,7 @@ export function CountrySwitcher() {
               onClick={() => void choose(o.lang)}
               className={cn(
                 'flex h-7 items-center gap-2 rounded-md px-2.5 text-xs font-semibold transition-colors',
-                active
-                  ? o.lang === 'pt'
-                    ? 'bg-brand-green-strong text-white'
-                    : 'bg-brand-orange text-ink'
-                  : 'text-slate-200 hover:bg-white/10',
+                active ? 'bg-white/10 text-ivory ring-1 ring-gold/60' : 'text-ivory/60 hover:bg-white/5 hover:text-ivory',
               )}
             >
               <Flag country={o.country} />

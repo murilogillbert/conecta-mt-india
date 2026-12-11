@@ -52,7 +52,7 @@ export function ProductsPage() {
   return (
     <Container>
       <PageHeader title={t('showcase.title')} subtitle={t('showcase.subtitle')} />
-      <form role="search" onSubmit={(e) => e.preventDefault()} className="mb-6 grid gap-3 rounded-2xl border border-slate-200/80 bg-white/90 shadow-sm p-4 sm:grid-cols-2 lg:grid-cols-5">
+      <form role="search" onSubmit={(e) => e.preventDefault()} className="mb-6 grid gap-3 rounded-lg border border-line bg-white p-4 sm:grid-cols-2 lg:grid-cols-5">
         <div className="flex flex-col gap-1.5">
           <Label htmlFor="p-q">{t('directory.search')}</Label>
           <Input id="p-q" type="search" defaultValue={filters.q} onChange={(e) => setFilter('q', e.target.value)} />
@@ -86,7 +86,7 @@ export function ProductsPage() {
       {isPending ? <Spinner /> : error ? <ErrorState error={error} /> : data.length === 0 ? (
         <EmptyState>{t('showcase.empty')}</EmptyState>
       ) : (
-        <ul className="divide-y divide-slate-100 rounded-2xl border border-slate-200/80 bg-white/90 shadow-sm px-5">
+        <ul className="divide-y divide-line rounded-lg border border-line bg-white px-5">
           {data.map((p) => <ProductRow key={p.id} product={p} showKind />)}
         </ul>
       )}

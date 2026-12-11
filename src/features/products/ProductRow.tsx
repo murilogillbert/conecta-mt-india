@@ -26,7 +26,7 @@ export function ProductRow({ product, showKind = false }: { product: ProductWith
       {product.description && <p className="line-clamp-2 text-sm text-slate-600">{product.description}</p>}
       <div className="flex flex-wrap items-center gap-2 text-xs text-slate-600">
         {product.company && (
-          <Link to={`/empresas/${product.company.id}`} className="flex items-center gap-1.5 font-medium text-brand-blue hover:underline">
+          <Link viewTransition to={`/empresas/${product.company.id}`} className="flex items-center gap-1.5 font-medium text-brand-blue hover:underline">
             <Flag country={product.company.country} />
             {product.company.trade_name || product.company.name}
           </Link>

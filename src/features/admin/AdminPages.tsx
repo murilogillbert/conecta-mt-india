@@ -115,7 +115,7 @@ export function AdminUsersPage() {
       <PageHeader title={t('admin.users')} actions={<Button onClick={() => setInviting(true)}><UserPlus aria-hidden /> {t('admin.invite')}</Button>} />
       <Input type="search" className="mb-4 max-w-sm" aria-label={t('directory.search')} placeholder={t('admin.searchUsers')} value={search} onChange={(e) => setSearch(e.target.value)} />
       {list.isPending ? <Spinner /> : list.error ? <ErrorState error={list.error} /> : (
-        <div className="overflow-x-auto rounded-2xl border border-slate-200/80 bg-white/90 shadow-sm">
+        <div className="overflow-x-auto rounded-lg border border-line bg-white">
           <table className="w-full text-left text-sm">
             <thead className="bg-slate-50 text-xs uppercase text-slate-600">
               <tr>
@@ -244,7 +244,7 @@ function SimpleCrud({
       ) : (
         <ul className="flex flex-col gap-2">
           {list.data.map((row) => (
-            <li key={String(row[pk])} className="flex items-start justify-between gap-3 rounded-xl border border-slate-200/80 bg-white/90 p-4 transition-shadow hover:shadow-md text-sm">
+            <li key={String(row[pk])} className="flex items-start justify-between gap-3 card-quiet rounded-lg border border-line bg-white p-4 text-sm">
               <div className="min-w-0">
                 {columns.map((c, i) => (
                   <p key={c} className={i === 0 ? 'font-medium' : 'line-clamp-2 text-slate-600'}>{String(row[c] ?? '')}</p>
@@ -385,7 +385,7 @@ export function AdminAuditPage() {
     <div>
       <PageHeader title={t('admin.audit')} />
       {list.isPending ? <Spinner /> : list.error ? <ErrorState error={list.error} /> : (
-        <div className="overflow-x-auto rounded-2xl border border-slate-200/80 bg-white/90 shadow-sm">
+        <div className="overflow-x-auto rounded-lg border border-line bg-white">
           <table className="w-full text-left text-sm">
             <thead className="bg-slate-50 text-xs uppercase text-slate-600">
               <tr>

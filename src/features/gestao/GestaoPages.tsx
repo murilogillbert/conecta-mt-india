@@ -144,18 +144,11 @@ export function GestaoHomePage() {
         {cards.map((c, i) => (
           <div
             key={c.label}
-            className="card-enter card-lift relative overflow-hidden rounded-2xl border border-slate-200/80 bg-white/90 p-4 shadow-sm"
+            className={cn('card-enter relative rounded-lg border border-line bg-white p-5', i === 0 && 'border-gold/60')}
             style={{ animationDelay: `${i * 50}ms` }}
           >
-            <span
-              aria-hidden
-              className={cn(
-                'absolute inset-x-0 top-0 h-1 bg-linear-to-r',
-                ['from-yellow-300 to-amber-500', 'from-emerald-400 to-brand-green-strong', 'from-rose-400 to-red-600', 'from-brand-green to-brand-yellow', 'from-brand-orange to-brand-green', 'from-sky-400 to-brand-blue', 'from-emerald-400 to-teal-600', 'from-amber-300 to-orange-500'][i % 8],
-              )}
-            />
-            <dt className="text-xs font-medium text-slate-600">{c.label}</dt>
-            <dd className="mt-1 text-3xl font-extrabold text-brand-blue">
+            <dt className="text-xs font-medium uppercase tracking-wider text-slate-500">{c.label}</dt>
+            <dd className="mt-2 font-display text-4xl text-navy">
               <CountUp value={c.value ?? (s ? 0 : undefined)} />
             </dd>
           </div>
@@ -168,7 +161,7 @@ export function GestaoHomePage() {
         ) : (
           <ul className="flex flex-col gap-2">
             {queue.data.map((c) => (
-              <li key={c.id} className="flex flex-wrap items-start justify-between gap-3 rounded-xl border border-slate-200/80 bg-white/90 p-4 transition-shadow hover:shadow-md">
+              <li key={c.id} className="flex flex-wrap items-start justify-between gap-3 card-quiet rounded-lg border border-line bg-white p-4">
                 <div className="min-w-0 text-sm">
                   <Link to={`/gestao/empresas/${c.id}`} className="flex items-center gap-2 font-semibold text-brand-blue hover:underline">
                     <Flag country={c.country} /> {c.name}
@@ -222,7 +215,7 @@ export function GestaoCompaniesPage() {
         title={t('gestao.companies')}
         actions={<Link to="/gestao/empresas/nova" className={buttonVariants()}><Plus aria-hidden /> {t('gestao.newMapped')}</Link>}
       />
-      <div className="mb-4 grid gap-3 rounded-2xl border border-slate-200/80 bg-white/90 shadow-sm p-4 sm:grid-cols-4">
+      <div className="mb-4 grid gap-3 rounded-lg border border-line bg-white p-4 sm:grid-cols-4">
         <Input type="search" aria-label={t('directory.search')} placeholder={t('gestao.searchPlaceholder')} defaultValue={f.q} onChange={(e) => setFilter('q', e.target.value)} />
         <Select aria-label={t('fields.status')} value={f.status} onChange={(e) => setFilter('status', e.target.value)}>
           <option value="">{t('fields.status')}: {t('common.all')}</option>
@@ -241,7 +234,7 @@ export function GestaoCompaniesPage() {
       {list.isPending ? <Spinner /> : list.error ? <ErrorState error={list.error} /> : list.data.length === 0 ? (
         <EmptyState>{t('directory.empty')}</EmptyState>
       ) : (
-        <div className="overflow-x-auto rounded-2xl border border-slate-200/80 bg-white/90 shadow-sm">
+        <div className="overflow-x-auto rounded-lg border border-line bg-white">
           <table className="w-full text-left text-sm">
             <thead className="bg-slate-50 text-xs uppercase text-slate-600">
               <tr>
@@ -515,7 +508,7 @@ export function GestaoOpportunitiesPage() {
       ) : (
         <ul className="flex flex-col gap-2">
           {list.data.map((o) => (
-            <li key={o.id} className="flex items-start justify-between gap-3 rounded-xl border border-slate-200/80 bg-white/90 p-4 transition-shadow hover:shadow-md">
+            <li key={o.id} className="flex items-start justify-between gap-3 card-quiet rounded-lg border border-line bg-white p-4">
               <div>
                 <p className="flex flex-wrap items-center gap-2 font-medium">
                   {o.title}
@@ -582,7 +575,7 @@ export function GestaoConnectionsPage() {
       {list.isPending ? <Spinner /> : list.error ? <ErrorState error={list.error} /> : list.data.length === 0 ? (
         <EmptyState>{t('panel.connections.none')}</EmptyState>
       ) : (
-        <div className="overflow-x-auto rounded-2xl border border-slate-200/80 bg-white/90 shadow-sm">
+        <div className="overflow-x-auto rounded-lg border border-line bg-white">
           <table className="w-full text-left text-sm">
             <thead className="bg-slate-50 text-xs uppercase text-slate-600">
               <tr>

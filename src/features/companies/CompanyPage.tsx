@@ -20,7 +20,6 @@ import { useAuth } from '@/features/auth/AuthProvider';
 import { supabase } from '@/lib/supabase';
 import { useSectorName } from '@/lib/queries';
 import { cn, errorKey, safeUrl } from '@/lib/utils';
-import { BubbleBackground } from '@/components/effects';
 
 export function useCompanyDetails(id: string | undefined) {
   return useQuery({
@@ -82,7 +81,7 @@ function ConnectBox({ companyId, companyName }: { companyId: string; companyName
 
   if (!user) {
     return (
-      <Link to={`/entrar?next=${encodeURIComponent(location.pathname)}`} className={buttonVariants({ size: 'lg' })}>
+      <Link viewTransition to={`/entrar?next=${encodeURIComponent(location.pathname)}`} className={buttonVariants({ size: 'lg' })}>
         <Handshake aria-hidden /> {t('connect.button')}
       </Link>
     );
@@ -164,23 +163,23 @@ export function CompanyPage() {
 
   return (
     <Container className="flex flex-col gap-6">
-      <div className="animate-fade-up relative overflow-hidden rounded-3xl border border-slate-200/80 bg-white/90 shadow-lg shadow-blue-950/5">
-        <div
-          aria-hidden
-          className={cn(
-            'relative h-28 overflow-hidden bg-linear-to-r bg-[length:200%_100%] animate-gradient',
-            c.country === 'BR' ? 'from-brand-green-strong via-brand-blue to-[#0a5a7a]' : 'from-brand-orange-strong via-brand-orange to-brand-green-strong',
-          )}
-        >
-          <BubbleBackground intense />
+      <div className="animate-fade-up relative overflow-hidden rounded-lg border border-line bg-white">
+        {/* Faixa marinho com a foto do país de origem */}
+        <div aria-hidden className="photo-navy h-32 bg-navy">
+          <img
+            src={c.country === 'BR' ? '/images/fiemt-etanol-graos.webp' : '/images/mumbai.webp'}
+            alt=""
+            className="inset-0 h-full w-full object-cover"
+          />
+          <span className={cn('absolute bottom-0 left-6 h-0.5 w-16', c.country === 'BR' ? 'bg-gold' : 'bg-saffron')} />
         </div>
       <div className="relative flex flex-col gap-4 p-6 pt-0 sm:flex-row sm:items-start">
         {/* Só o logo sobe sobre a faixa; nome e dados ficam no fundo branco (contraste) */}
-        <div className="-mt-12 self-start rounded-2xl bg-white p-1.5 shadow-lg">
+        <div className="-mt-12 self-start rounded-md bg-white p-1.5 shadow-lg">
           <CompanyLogo url={c.logo_url} name={c.name} size={88} />
         </div>
         <div className="min-w-0 flex-1 sm:pt-4">
-          <h1 className="text-2xl font-extrabold sm:text-3xl">{c.trade_name || c.name}</h1>
+          <h1 className="text-3xl font-normal text-navy sm:text-4xl">{c.trade_name || c.name}</h1>
           {c.trade_name && <p className="text-sm text-slate-600">{c.name}</p>}
           <p className="mt-2 flex flex-wrap items-center gap-2 text-sm text-slate-700">
             <Flag country={c.country} /> {t(`country.${c.country}`)}

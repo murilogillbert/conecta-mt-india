@@ -140,7 +140,7 @@ export function DashboardPage() {
                     <>
                       <div className="h-3 w-full overflow-hidden rounded-full bg-slate-100" role="progressbar" aria-valuenow={completeness.data.percent} aria-valuemin={0} aria-valuemax={100} aria-label={t('panel.dashboard.completeness')}>
                         <div
-                          className="h-full rounded-full bg-linear-to-r from-brand-green via-brand-yellow to-brand-orange transition-[width] duration-1000 ease-out"
+                          className="h-full rounded-full bg-gold transition-[width] duration-1000 ease-out"
                           style={{ width: `${completeness.data.percent}%` }}
                         />
                       </div>
@@ -293,7 +293,7 @@ export function OpportunitiesList() {
   return (
     <ul className="grid gap-3">
       {data.map((o) => (
-        <li key={o.id} className="rounded-2xl border border-slate-200/80 bg-white/90 shadow-sm p-4">
+        <li key={o.id} className="rounded-lg border border-line bg-white p-4">
           <div className="flex flex-wrap items-center gap-2">
             <span className="font-semibold">{o.title}</span>
             {o.kind && <Badge variant="blue">{t(`interest.${o.kind}`)}</Badge>}
@@ -378,7 +378,7 @@ export function PanelConnectionsPage() {
         {rows.map((r) => {
           const other = direction === 'received' ? r.from : r.to;
           return (
-            <li key={r.id} className="flex flex-wrap items-start justify-between gap-3 rounded-xl border border-slate-200/80 bg-white/90 p-4 transition-shadow hover:shadow-md">
+            <li key={r.id} className="flex flex-wrap items-start justify-between gap-3 card-quiet rounded-lg border border-line bg-white p-4">
               <div className="min-w-0">
                 <p className="flex items-center gap-2 font-medium">
                   {other ? (

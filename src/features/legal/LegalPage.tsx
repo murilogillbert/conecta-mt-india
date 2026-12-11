@@ -30,7 +30,7 @@ export function NotFoundPage() {
     <Container>
       <EmptyState>
         <p className="mb-4 text-lg font-semibold">{t('notFound.title')}</p>
-        <Link to="/" className={buttonVariants()}>{t('notFound.home')}</Link>
+        <Link viewTransition to="/" className={buttonVariants()}>{t('notFound.home')}</Link>
       </EmptyState>
     </Container>
   );
